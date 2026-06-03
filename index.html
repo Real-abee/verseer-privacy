@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – VerSeer</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f9f7f4;
+      color: #1f2937;
+    }
+    h1 {
+      color: #675746;
+    }
+    h2 {
+      color: #675746;
+      margin-top: 24px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #6b7280;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for VerSeer</h1>
+  <p><strong>Last updated:</strong> June 3, 2026</p>
+
+  <p>VerSeer (the "App") is a Bible study tool designed to help users search and understand Scripture. Your privacy is important to us.</p>
+
+  <h2>1. No Data Collection</h2>
+  <p>VerSeer does **not** collect, store, or share any personal data. We do not require account creation, login, or any form of registration. The App does not track your location, device identifiers, or usage beyond what is strictly necessary for the features you use.</p>
+
+  <h2>2. Local Storage (On Your Device)</h2>
+  <p>Your bookmarks, search history, and selected explanation preferences are stored **only on your own device** using AsyncStorage (React Native). This data never leaves your device. You can clear it at any time by uninstalling the App or clearing the App's data in your device settings.</p>
+
+  <h2>3. API Calls (Verse & Phrase Search)</h2>
+  <p>When you search for a verse or a phrase, the App sends your query to our backend server (hosted on Render) to retrieve Bible text (from a third‑party Bible API) or to generate an explanation using DeepSeek AI. These requests contain only the search terms and a randomly generated user identifier (created locally on first launch) that is used solely for rate limiting to prevent abuse. No personal information is included, and no data is retained after the response is returned.</p>
+
+  <h2>4. Video Requests & Notifications</h2>
+  <p>If you request a video explanation for a verse, that request is stored in our database (hosted on Supabase). The request contains only the verse reference and your anonymous user ID. It is used solely to notify you (via in‑app notification) when a video becomes available. No other personal data is stored.</p>
+
+  <h2>5. Third‑Party Services</h2>
+  <p>The App uses the following third‑party services, each of which has its own privacy policy:</p>
+  <ul>
+    <li><strong>DeepSeek API</strong> – for generating AI explanations. They may process the phrase or verse you submit, but no persistent data is stored by them on our behalf. (<a href="https://deepseek.com/privacy" target="_blank">DeepSeek Privacy Policy</a>)</li>
+    <li><strong>Supabase</strong> – for storing anonymous video requests. (<a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>)</li>
+    <li><strong>Render</strong> – for hosting our backend server. (<a href="https://render.com/privacy" target="_blank">Render Privacy Policy</a>)</li>
+  </ul>
+
+  <h2>6. Children's Privacy</h2>
+  <p>VerSeer is not directed at children under the age of 13. We do not knowingly collect any personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us so that we can delete it.</p>
+
+  <h2>7. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page, and the "Last updated" date will be revised. We encourage you to review this page periodically.</p>
+
+  <h2>8. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+  <p><strong>Email:</strong> verseer.app@gmail.com</p>
+
+  <footer>
+    &copy; 2026 VerSeer. All rights reserved.
+  </footer>
+</body>
+</html>
